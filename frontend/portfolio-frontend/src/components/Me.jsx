@@ -88,10 +88,11 @@ function Me() {
                         <div>
                             <p className="text-2xl font-bold ">Sosial Media</p>
                             <div className="h-1 w-36 bg-gray-300 mb-4"></div>
-                            <ul>
-                                <li className="text-xl mb-1">  <a href="https://instagram.com/muhammadzakyrai" className="text-blue-500 hover:underline">muhammadzakyrai</a></li>
-                                <li className="text-xl mb-1">Youtube: <a href="https://youtube.com/@muhammadzakyrai" className="text-blue-500 hover:underline">@muhammadzakyrai</a></li>
-                            </ul>
+
+                            <div className="text-xl mb-1 flex flex-row gap-x-3">
+                                <p className="block">Linktree : </p>
+                                <a href="https://linktr.ee/MuhammadDzakyRaihan" className="text-blue-500 hover:underline block">https://linktr.ee/MuhammadDzakyRaihan</a>
+                            </div>
                         </div>
                     </div>
                 </div>

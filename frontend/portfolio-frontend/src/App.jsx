@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Me from "./components/me";
+import Me from "./components/Me";
 
 
 function App() {
