@@ -1,5 +1,8 @@
 import { useEffect, useState } from "react";
 import Me from "./components/me";
+import { TypeAnimation } from "react-type-animation";
+import Portfolio from "./components/Portfolio";
+import Entrance from "./components/animation/Entrance";
 
 
 function App() {
@@ -31,7 +34,9 @@ function App() {
             Portfolio
           </p>
         </div>
-        <Me />
+        {
+          activeTabs == 'me' ? <Me /> : <Portfolio />
+        }
       </div>
     </div >
   );
