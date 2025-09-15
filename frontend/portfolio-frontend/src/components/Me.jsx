@@ -95,6 +95,26 @@ function Me() {
                                     <li className="text-xl mb-1">Youtube: <a href="https://youtube.com/@muhammadzakyrai" className="text-blue-500 hover:underline">@muhammadzakyrai</a></li>
                                 </ul>
                             </div>
+
+                        </div>
+                        <div>
+                            <p className="text-2xl font-bold">Kemampuan Pemrograman</p>
+                            <div className="h-1 w-80 bg-gray-300 mb-4"></div>
+                            <p className="text-xl mb-1">Javascript, PHP, CSS, Tailwindcss, Java, Python, Dart, Laravel React, Flutter, React-Redux, MySql, </p>
+                        </div>
+                        <div>
+                            <p className="text-2xl font-bold ">Ketertarikan</p>
+                            <div className="h-1 w-36 bg-gray-300 mb-4"></div>
+                            <p className="text-xl mb-1">Menulis Blog, Koding, Anime, Machine Learning</p>
+                        </div>
+                        <div>
+                            <p className="text-2xl font-bold ">Sosial Media</p>
+                            <div className="h-1 w-36 bg-gray-300 mb-4"></div>
+
+                            <div className="text-xl mb-1 flex flex-row gap-x-3">
+                                <p className="block">Linktree : </p>
+                                <a href="https://linktr.ee/MuhammadDzakyRaihan" className="text-blue-500 hover:underline block">https://linktr.ee/MuhammadDzakyRaihan</a>
+                            </div>
                         </div>
                     </div>
                 </div>
